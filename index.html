@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nelly Marsellah Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <a class="logo" href="#home">Nelly Marsellah</a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div>
+                    <p>MY PORTFOLIO</p>
+                    <h1>Hello, I'm <span>Nelly Marsellah</span></h1>
+                    <p>Welcome to my portfolio!</p>
+                    <a class="button" href="#projects">View Projects</a>
+                    <a class="button" href="#contact">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-image"></div>
+                    <div>
+                        <h3>Design and Development</h3>
+                        <p>I build simple, useful and responsive websites.</p>
+                        <p>I enjoy learning new technologies and improving my skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2 class="title">My Skills</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Skill</th>
+                            <th>Description</th>
+                            <th>Level</th>
+                            <th>Experience</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>HTML</strong></td>
+                            <td>Creates page structure.</td>
+                            <td>Advanced</td>
+                            <td>3 years</td>
+                        </tr>
+                        <tr>
+                            <td><strong>CSS</strong></td>
+                            <td>Adds style to pages.</td>
+                            <td>Advanced</td>
+                            <td>3 years</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JavaScript</strong></td>
+                            <td>Adds interaction.</td>
+                            <td>Intermediate</td>
+                            <td>2 years</td>
+                        </tr>
+                        <tr>
+                            <td><strong>UI/UX Design</strong></td>
+                            <td>Creates simple designs.</td>
+                            <td>Intermediate</td>
+                            <td>2 years</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Git</strong></td>
+                            <td>Tracks project changes.</td>
+                            <td>Beginner</td>
+                            <td>1 year</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2 class="title">Featured Projects</h2>
+                <div class="grid">
+                    <article class="card project">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d" alt="ShopEasy">
+                        <div class="project-info"><h3>ShopEasy</h3><p>An online shopping website.</p><span class="tag">HTML</span><span class="tag">CSS</span></div>
+                    </article>
+                    <article class="card project">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="TaskFlow">
+                        <div class="project-info"><h3>Project Tracker</h3><p>A project tracking dashboard.</p><span class="tag">UI/UX</span><span class="tag">CSS</span></div>
+                    </article>
+                    <article class="card project">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="TravelDest">
+                        <div class="project-info"><h3>TravelDest</h3><p>A travel destination website.</p><span class="tag">Responsive</span><span class="tag">JavaScript</span></div>
+                    </article>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project</th>
+                            <th>Technology</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ShopEasy</td>
+                            <td>HTML and CSS</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>Project Tracker</td>
+                            <td>UI/UX and CSS</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>TravelDest</td>
+                            <td>Responsive CSS and JavaScript</td>
+                            <td>In progress</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="title">Contact Me</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's work together</h3>
+                        <p>Email: nellymarsellah@gmail.com</p>
+                        <p>Location: Nyeri, Kenya</p>
+                    </div>
+                    <form>
+                        <label for="name">Name</label><input type="text" id="name" placeholder="Your name" required>
+                        <label for="email">Email</label><input type="email" id="email" placeholder="Your email" required>
+                        <label for="subject">Subject</label>
+                        <select id="subject"><option>New project</option><option>Collaboration</option><option>General question</option></select>
+                        <label for="message">Message</label><textarea id="message" placeholder="Write your message" required></textarea>
+                        <button class="button" type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 Nelly Marsellah</p></footer>
+</body>
+</html>
